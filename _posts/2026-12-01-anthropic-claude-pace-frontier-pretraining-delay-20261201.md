@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Anthropic Claude 최신 소식 — 차기 모델 프리트레이닝 1월로 6주 연기, 'AI 감속' 법안 5원칙 공개 (2026.12.1)"
+title: "Anthropic Claude 최신 소식 — 차기 모델 프리트레이닝 6주 연기, 그 뒤에 실제로 벌어진 일 (2026.12.1)"
 date: 2026-12-01 16:55:00 +0900
 categories: [career]
 tags: [Anthropic, Claude, 클로드, 다리오아모데이, 프리트레이닝연기, RSI, AI규제, CAISSI, 안전정책, 클로드API, AI에이전트, 업무자동화, AI뉴스, 2026년12월]
@@ -15,6 +15,8 @@ description: "2026년 11월 30일 다리오 아모데이가 'We Must Pace the Fr
 Claude로 자동화 파이프라인을 돌리거나, 다음 모델 나오면 갈아탄다는 계획을 세워두고 기다리는 분들이라면 11월 30일 소식은 그냥 흘려보기 어렵습니다. **Anthropic이 차기 프런티어 모델의 프리트레이닝 시작을 11월에서 1월로, 최소 6주 미뤘습니다.**
 
 경쟁사보다 먼저 좋은 모델을 내는 게 곧 순위인 시장에서, 그것도 상장 직후에 6주를 스스로 버리는 결정은 흔치 않습니다. 이유도 "버그 때문"도 "장애 때문"도 아닙니다. **모델 가중치 보안과 정렬(alignment) 품질을 더 올린 다음에 학습을 시작하겠다**는 쪽입니다.
+
+같은 날 OpenAI도 초지능 통제 원칙 문서를 냈습니다. 두 문서를 나란히 비교한 글은 [OpenAI '초지능 통제' 원칙 정리](/2026/12/01/openai-superintelligence-control-manifesto-20261201/)에 따로 정리했고, 이 글은 **Anthropic이 실제로 집행한 조치와 Claude 사용자 쪽 영향**에 집중합니다.
 
 ![다리오 아모데이 Anthropic CEO. 2023년 TechCrunch Disrupt 무대에서.](https://pub-a8e00ddf355f47339bd2e01ff3221de7.r2.dev/assets/images/posts/anthropic-claude-pace-frontier-pretraining-delay-20261201/00-hero.jpg)
 
