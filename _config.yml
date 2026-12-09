@@ -31,6 +31,7 @@ category_order:
   - finance
   - travel
   - career
+  - ai-issue
   - education
   - products
   - food
@@ -42,6 +43,7 @@ category_names:
   finance: "💰 재테크"
   travel: "✈️ 여행"
   career: "🤖 AI 에이전트"
+  ai-issue: "🔥 AI 이슈"
   education: "📚 자녀교육"
   products: "🧭 제품비교·가이드"
   food: "🍽️ 맛집"
