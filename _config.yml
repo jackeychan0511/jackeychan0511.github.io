@@ -49,6 +49,9 @@ category_names:
   team-jackchankey: "📱 앱개발"
   essay: "📝 에세이"
 
+# 상단 메뉴에 유튜브 항목 표시 여부 (false = 숨김)
+nav_show_youtube: false
+
 author:
   name: "재찬키"
   email: ""
